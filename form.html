@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Savora Bites - Pemesanan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Savora Bites</h1>
+        <nav>
+            <a href="index.html">Beranda</a>
+            <a href="form.html">Pemesanan</a>
+            <a href="gallery.html">Katalog</a>
+        </nav>
+    </header>
+    <main>
+        <section class="order-form">
+            <h2>Form Pemesanan</h2>
+            <form id="orderForm">
+                <label for="nama">Nama Pelanggan:</label>
+                <input type="text" id="nama" name="nama" required>
+
+                <label for="telepon">Nomor Telepon:</label>
+                <input type="text" id="telepon" name="telepon" required>
+
+                <label for="alamat">Alamat Pengiriman:</label>
+                <input type="text" id="alamat" name="alamat" required>
+
+                <label>Jenis Produk:</label>
+
+                <input type="radio" id="makanan" name="jenis" value="makanan" required>
+                <label for="makanan">Makanan</label>
+                <input type="radio" id="minuman" name="jenis" value="minuman">
+                <label for="minuman">Minuman</label>
+
+                <label for="menu">Nama Menu:</label>
+                <input type="text" id="menu" name="menu" required>
+
+                <label for="jumlah">Jumlah Pesanan:</label>
+                <input type="number" id="jumlah" name="jumlah" required>
+
+                <label for="tanggal">Tanggal Pemesanan:</label>
+                <input type="date" id="tanggal" name="tanggal" required>
+
+                <button type="submit">Kirim Pesanan</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+    <script src="script.js"></script>
+</body>
+</html>
